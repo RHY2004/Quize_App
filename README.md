@@ -27,10 +27,10 @@ This project was developed as part of the **Edunet Foundation – IBM SkillBuild
 
 ## 📂 Project Structure  
 
-├── index.html # Main application file
-├── style.css # Styling (if separated from HTML)
-├── script.js # Quiz logic (if separated from HTML)
-└── README.md # Project documentation
+- ├── index.html # Main application file
+- ├── style.css # Styling (if separated from HTML)
+- ├── script.js # Quiz logic (if separated from HTML)
+- └── README.md # Project documentation
 
 
 
